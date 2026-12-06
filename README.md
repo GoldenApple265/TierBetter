@@ -1,4 +1,4 @@
-# Tier App
+# TierBetter
 
 ## Setup
 
